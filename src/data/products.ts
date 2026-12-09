@@ -11,19 +11,19 @@ import redOxide from '../assets/products/pack-red-oxide.jpg';
 import undercoat from '../assets/products/pack-undercoat.jpg';
 import metallic from '../assets/products/pack-metallic.jpg';
 import wallSealer from '../assets/products/pack-wall-sealer.jpg';
-import wallTexture from '../assets/products/bucket-wall-texture.jpg';
-import sheeshaPutty from '../assets/products/bucket-sheesha-putty.jpg';
+import wallTexture from '../assets/products/premium wall texture.jpeg';
+import sheeshaPutty from '../assets/products/preium sheesha wall putty.jpeg';
 import exteriorPrimer from '../assets/products/pack-exterior-primer.jpg';
 import exteriorFilling from '../assets/products/pack-exterior-filling.jpg';
-import ncThinner from '../assets/products/can-nc-thinner.jpg';
+import ncThinner from '../assets/products/wood thinner.jpeg';
 import woodGloss from '../assets/products/pack-wood-gloss.jpg';
-import woodMatt from '../assets/products/can-wood-matt.jpg';
-import woodSealer from '../assets/products/can-wood-sealer.jpg';
+import woodMatt from '../assets/products/premium wood cover matt laquer.jpeg';
+import woodSealer from '../assets/products/wood cover sealer.jpeg';
 import goldWeather from '../assets/products/pack-gold-weather.jpg';
 import goldSilk from '../assets/products/pack-gold-silk.jpg';
 import goldPrimer from '../assets/products/pack-gold-primer.jpg';
-import goldFiller from '../assets/products/bucket-gold-filler.jpg';
-import projectEmulsion from '../assets/products/bucket-project-emulsion.jpg';
+import goldFiller from '../assets/products/gold wall filler.jpeg';
+import projectEmulsion from '../assets/products/gold acrylic primer.jpeg';
 
 export const products: Product[] = [
   {
